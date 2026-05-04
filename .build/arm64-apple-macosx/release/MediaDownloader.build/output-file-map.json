@@ -1,0 +1,19 @@
+{
+  "": {
+    "dependencies": "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/MediaDownloader.d",
+    "object": "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/MediaDownloader.o",
+    "swift-dependencies": "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/primary.swiftdeps"
+  },
+  "/Users/peter/MediaDownloader/Sources/MediaDownloader/MediaDownloaderApp.swift": {
+    "object": "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/MediaDownloaderApp.swift.o",
+    "swiftmodule": "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/MediaDownloaderApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/MediaDownloaderApp.swiftdeps",
+    "diagnostics": "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/MediaDownloaderApp.dia"
+  },
+  "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/DerivedSources/resource_bundle_accessor.swift": {
+    "object": "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/resource_bundle_accessor.swift.o",
+    "swiftmodule": "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/resource_bundle_accessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/resource_bundle_accessor.swiftdeps",
+    "diagnostics": "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/resource_bundle_accessor.dia"
+  }
+}

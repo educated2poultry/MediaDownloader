@@ -1,0 +1,104 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "MediaDownloader-arm64-apple-macosx-debug.exe": ["<MediaDownloader-arm64-apple-macosx-debug.exe>"]
+  "MediaDownloader-arm64-apple-macosx-debug.module": ["<MediaDownloader-arm64-apple-macosx-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": ["<MediaDownloader-arm64-apple-macosx-debug.exe>","<MediaDownloader-arm64-apple-macosx-debug.module>"]
+  "test": ["<MediaDownloader-arm64-apple-macosx-debug.exe>","<MediaDownloader-arm64-apple-macosx-debug.module>"]
+default: "main"
+nodes:
+  "/Users/peter/MediaDownloader/Sources/MediaDownloader/":
+    is-directory-structure: true
+    content-exclusion-patterns: [".git",".build"]
+  "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader":
+    is-mutated: true
+commands:
+  "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader-entitlement.plist":
+    tool: write-auxiliary-file
+    inputs: ["<entitlement-plist>","<com.apple.security.get-task-allow>"]
+    outputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader-entitlement.plist"]
+    description: "Write auxiliary file /Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader-entitlement.plist"
+
+  "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/peter/MediaDownloader/Sources/MediaDownloader/MediaDownloaderApp.swift","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/DerivedSources/resource_bundle_accessor.swift"]
+    outputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/sources"]
+    description: "Write auxiliary file /Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/sources"
+
+  "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.product/Objects.LinkFileList":
+    tool: write-auxiliary-file
+    inputs: ["<link-file-list>","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/MediaDownloaderApp.swift.o","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/resource_bundle_accessor.swift.o"]
+    outputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.product/Objects.LinkFileList"]
+    description: "Write auxiliary file /Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.product/Objects.LinkFileList"
+
+  "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader_MediaDownloader.bundle/AppIcon.icns":
+    tool: copy-tool
+    inputs: ["/Users/peter/MediaDownloader/Sources/MediaDownloader/Resources/AppIcon.icns"]
+    outputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader_MediaDownloader.bundle/AppIcon.icns"]
+    description: "Copying /Users/peter/MediaDownloader/Sources/MediaDownloader/Resources/AppIcon.icns"
+
+  "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader_MediaDownloader.bundle/AppIcon.png":
+    tool: copy-tool
+    inputs: ["/Users/peter/MediaDownloader/Sources/MediaDownloader/Resources/AppIcon.png"]
+    outputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader_MediaDownloader.bundle/AppIcon.png"]
+    description: "Copying /Users/peter/MediaDownloader/Sources/MediaDownloader/Resources/AppIcon.png"
+
+  "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader_MediaDownloader.bundle/AppIcon.svg":
+    tool: copy-tool
+    inputs: ["/Users/peter/MediaDownloader/Sources/MediaDownloader/Resources/AppIcon.svg"]
+    outputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader_MediaDownloader.bundle/AppIcon.svg"]
+    description: "Copying /Users/peter/MediaDownloader/Sources/MediaDownloader/Resources/AppIcon.svg"
+
+  "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Library/Developer/CommandLineTools/usr/bin/swiftc"]
+    outputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+
+  "<MediaDownloader-arm64-apple-macosx-debug.exe>":
+    tool: phony
+    inputs: ["<MediaDownloader-arm64-apple-macosx-debug.exe-CodeSigning>"]
+    outputs: ["<MediaDownloader-arm64-apple-macosx-debug.exe>"]
+
+  "<MediaDownloader-arm64-apple-macosx-debug.module>":
+    tool: phony
+    inputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/MediaDownloaderApp.swift.o","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/resource_bundle_accessor.swift.o","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/Modules/MediaDownloader.swiftmodule"]
+    outputs: ["<MediaDownloader-arm64-apple-macosx-debug.module>"]
+
+  "C.MediaDownloader-arm64-apple-macosx-debug.exe":
+    tool: shell
+    inputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/MediaDownloaderApp.swift.o","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/resource_bundle_accessor.swift.o","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.product/Objects.LinkFileList"]
+    outputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader"]
+    description: "Linking ./.build/arm64-apple-macosx/debug/MediaDownloader"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-L","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug","-o","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader","-module-name","MediaDownloader","-Xlinker","-no_warn_duplicate_libraries","-emit-executable","-Xlinker","-alias","-Xlinker","_MediaDownloader_main","-Xlinker","_main","-Xlinker","-rpath","-Xlinker","@loader_path","@/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.product/Objects.LinkFileList","-Xlinker","-rpath","-Xlinker","/Library/Developer/CommandLineTools/usr/lib/swift-6.2/macosx","-target","arm64-apple-macosx12.0","-Xlinker","-add_ast_path","-Xlinker","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/Modules/MediaDownloader.swiftmodule","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g"]
+
+  "C.MediaDownloader-arm64-apple-macosx-debug.exe-entitlements":
+    tool: shell
+    inputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader-entitlement.plist"]
+    outputs: ["<MediaDownloader-arm64-apple-macosx-debug.exe-CodeSigning>"]
+    description: "Applying debug entitlements to ./.build/arm64-apple-macosx/debug/MediaDownloader"
+    args: ["codesign","--force","--sign","-","--entitlements","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader-entitlement.plist","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader"]
+
+  "C.MediaDownloader-arm64-apple-macosx-debug.module":
+    tool: shell
+    inputs: ["/Users/peter/MediaDownloader/Sources/MediaDownloader/MediaDownloaderApp.swift","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/DerivedSources/resource_bundle_accessor.swift","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt","<MediaDownloader-arm64-apple-macosx-debug.module-resources>","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/sources"]
+    outputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/MediaDownloaderApp.swift.o","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/resource_bundle_accessor.swift.o","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/Modules/MediaDownloader.swiftmodule"]
+    description: "Compiling Swift Module 'MediaDownloader' (2 sources)"
+    args: ["/Library/Developer/CommandLineTools/usr/bin/swiftc","-module-name","MediaDownloader","-emit-dependencies","-emit-module","-emit-module-path","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/Modules/MediaDownloader.swiftmodule","-output-file-map","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/output-file-map.json","-incremental","-c","@/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader.build/sources","-I","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx12.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j12","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE","-module-cache-path","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-Xfrontend","-entry-point-function-name","-Xfrontend","MediaDownloader_main","-color-diagnostics","-swift-version","5","-I","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-L","/Library/Developer/CommandLineTools/Library/Developer/Frameworks","-plugin-path","/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing","-sdk","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-g","-Xcc","-isysroot","-Xcc","/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk","-Xcc","-fPIC","-Xcc","-g","-package-name","mediadownloader"]
+
+  "MediaDownloader-arm64-apple-macosx-debug.module-resources":
+    tool: phony
+    inputs: ["/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader_MediaDownloader.bundle/AppIcon.icns","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader_MediaDownloader.bundle/AppIcon.png","/Users/peter/MediaDownloader/.build/arm64-apple-macosx/debug/MediaDownloader_MediaDownloader.bundle/AppIcon.svg"]
+    outputs: ["<MediaDownloader-arm64-apple-macosx-debug.module-resources>"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: ["/Users/peter/MediaDownloader/Sources/MediaDownloader/","/Users/peter/MediaDownloader/Package.swift","/Users/peter/MediaDownloader/Package.resolved"]
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

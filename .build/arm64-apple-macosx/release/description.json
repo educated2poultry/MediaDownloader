@@ -1,0 +1,297 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+    "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader_MediaDownloader.bundle/AppIcon.icns" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/Sources/MediaDownloader/Resources/AppIcon.icns"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader_MediaDownloader.bundle/AppIcon.icns"
+        }
+      ]
+    },
+    "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader_MediaDownloader.bundle/AppIcon.png" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/Sources/MediaDownloader/Resources/AppIcon.png"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader_MediaDownloader.bundle/AppIcon.png"
+        }
+      ]
+    },
+    "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader_MediaDownloader.bundle/AppIcon.svg" : {
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/Sources/MediaDownloader/Resources/AppIcon.svg"
+        }
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader_MediaDownloader.bundle/AppIcon.svg"
+        }
+      ]
+    }
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.MediaDownloader-arm64-apple-macosx-release.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/sources",
+      "importPath" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/Sources/MediaDownloader/MediaDownloaderApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/DerivedSources/resource_bundle_accessor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "virtual",
+          "name" : "<MediaDownloader-arm64-apple-macosx-release.module-resources>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "MediaDownloader",
+      "moduleOutputPath" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/Modules/MediaDownloader.swiftmodule",
+      "objects" : [
+        "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/MediaDownloaderApp.swift.o",
+        "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/resource_bundle_accessor.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx12.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "12",
+        "-serialize-diagnostics",
+        "-O",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+        "-module-cache-path",
+        "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "MediaDownloader_main",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "mediadownloader",
+        "-disable-sandbox"
+      ],
+      "outputFileMapPath" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/MediaDownloaderApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/resource_bundle_accessor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/Modules/MediaDownloader.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/peter/MediaDownloader/Sources/MediaDownloader/MediaDownloaderApp.swift",
+        "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/DerivedSources/resource_bundle_accessor.swift"
+      ],
+      "tempsPath" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "MediaDownloader" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MediaDownloader",
+      "-package-name",
+      "mediadownloader",
+      "-c",
+      "/Users/peter/MediaDownloader/Sources/MediaDownloader/MediaDownloaderApp.swift",
+      "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/DerivedSources/resource_bundle_accessor.swift",
+      "-I",
+      "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx12.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "12",
+      "-serialize-diagnostics",
+      "-O",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_AVAILABLE",
+      "-module-cache-path",
+      "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "MediaDownloader_main",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.4.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "mediadownloader",
+      "-disable-sandbox",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "MediaDownloader" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/Sources/MediaDownloader/MediaDownloaderApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/DerivedSources/resource_bundle_accessor.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/sources"
+    },
+    "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/MediaDownloaderApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.build/resource_bundle_accessor.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/MediaDownloader.product/Objects.LinkFileList"
+    },
+    "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/peter/MediaDownloader/.build/arm64-apple-macosx/release/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

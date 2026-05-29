@@ -1,0 +1,16 @@
+# Xcode build output
+Build/
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.swiftpm/
+
+# Xcode user-specific settings
+*.xcodeproj/project.xcworkspace/xcuserdata/
